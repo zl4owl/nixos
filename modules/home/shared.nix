@@ -20,6 +20,7 @@ let
       coreutils
       findutils
       curl
+      gh
       jq
       imagemagick
       wal-pkg
